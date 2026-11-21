@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "my-server-mcp"
+version = "1.0.0"
+description = "Zero-dependency MCP server for executing commands and transferring files on a remote server over SSH/SCP."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+my-server-mcp = "my_server_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
