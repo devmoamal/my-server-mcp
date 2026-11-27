@@ -1,0 +1,1 @@
+When the user asks about "my server", "the server", or remote host operations, use the `my-server-mcp` MCP tools (`server_exec`, `server_sudo_exec`, `server_session_*`, `server_info`, `server_list_dir`, `server_read_file`, `server_write_file`, `server_service`, `server_logs`, `server_upload`, `server_download`) directly instead of manual shell SSH commands.

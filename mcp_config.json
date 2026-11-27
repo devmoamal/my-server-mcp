@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "my-server-mcp": {
+      "command": "python3",
+      "args": ["src/my_server_mcp/__main__.py"]
+    }
+  }
+}

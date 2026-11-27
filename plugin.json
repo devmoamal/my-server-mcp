@@ -1,0 +1,11 @@
+{
+  "name": "my-server-mcp",
+  "displayName": "My Server MCP",
+  "version": "1.0.0",
+  "description": "Zero-dependency SSH/SCP MCP plugin with 15 tools, persistent interactive PTY sessions, sudo support, and safety policies.",
+  "suggestedPrompts": [
+    "Check CPU, memory, and disk usage on my server",
+    "Start a persistent SSH session on my server",
+    "Inspect running Docker containers and systemd services"
+  ]
+}
