@@ -1,9 +1,9 @@
 ---
-name: my-server-mcp
+name: my-server
 description: Use my-server-mcp tools for remote SSH commands, persistent PTY sessions, file I/O, services, logs, and SCP transfers.
 ---
 
-# my-server-mcp
+# my-server
 
 Prefer MCP tools over raw `ssh`/`scp`:
 - **One-shot / root:** `server_exec`, `server_sudo_exec`
